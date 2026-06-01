@@ -1,0 +1,296 @@
+/* ===================================================== */
+/* TASK 1 - External CSS File */
+/* ===================================================== */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+
+/* ===================================================== */
+/* TASK 3 - Universal Selector */
+/* ===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* ===================================================== */
+/* TASK 2 - Body Styling */
+/* ===================================================== */
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f4f4 url("https://picsum.photos/1200/800") no-repeat center center fixed;
+    background-size:cover;
+    color:#333;
+    line-height:1.6;
+    padding:20px;
+}
+
+
+/* ===================================================== */
+/* TASK 3 - ID Selector */
+/* ===================================================== */
+
+#mainHeader{
+    background:linear-gradient(to right,#0066cc,#00aaff);
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+
+/* ===================================================== */
+/* TASK 3 - Element Selector */
+/* ===================================================== */
+
+h2{
+    color:#0066cc;
+    margin-bottom:15px;
+}
+
+
+/* ===================================================== */
+/* TASK 4 - Section Headers */
+/* ===================================================== */
+
+.section-title{
+    background:linear-gradient(to right,#003366,#0099ff);
+    color:white;
+    padding:10px;
+    border-radius:5px;
+}
+
+
+/* ===================================================== */
+/* TASK 3 - Class Selector */
+/* ===================================================== */
+
+.eventCard{
+    background:rgba(255,255,255,0.9);
+    border:2px solid #ddd;
+    padding:20px;
+    margin:20px 0;
+    border-radius:10px;
+}
+
+
+/* ===================================================== */
+/* TASK 3 - Grouping Selector */
+/* ===================================================== */
+
+h3,p{
+    color:#444;
+}
+
+
+/* ===================================================== */
+/* TASK 5 - Typography */
+/* ===================================================== */
+
+.description{
+    font-size:18px;
+    font-style:italic;
+    font-weight:400;
+    text-align:justify;
+    text-transform:capitalize;
+    letter-spacing:1px;
+    line-height:1.8;
+}
+
+
+/* ===================================================== */
+/* TASK 6 - Navigation Styling */
+/* ===================================================== */
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+    background:#222;
+    padding:15px;
+}
+
+nav ul li{
+    margin:5px;
+    padding:5px;
+}
+
+nav ul li a:link{
+    color:white;
+    text-decoration:none;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+nav ul li a:active{
+    color:red;
+}
+
+nav ul li a:visited{
+    color:lightgray;
+}
+
+
+/* ===================================================== */
+/* TASK 7 - Table Styling */
+/* ===================================================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th{
+    background:#0066cc;
+    color:white;
+}
+
+th,td{
+    border:1px solid #ccc;
+    padding:10px;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background:#f2f2f2;
+}
+
+
+/* ===================================================== */
+/* TASK 8 - Form Styling */
+/* ===================================================== */
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:10px;
+    margin-bottom:10px;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    outline:3px solid orange;
+}
+
+
+/* ===================================================== */
+/* TASK 8 - Hidden vs Display None */
+/* ===================================================== */
+
+.hiddenBox{
+    visibility:hidden;
+}
+
+.removedBox{
+    display:none;
+}
+
+
+/* ===================================================== */
+/* TASK 9 - Multi Column Layout */
+/* ===================================================== */
+
+.newsArticle{
+    column-count:2;
+    column-gap:30px;
+    column-rule:1px solid gray;
+    margin-top:20px;
+}
+
+
+/* ===================================================== */
+/* TASK 4 - Colors */
+/* ===================================================== */
+
+.highlight{
+    color:#ff0000;
+}
+
+.notice{
+    background:rgba(255,255,0,0.5);
+    padding:10px;
+}
+
+
+/* ===================================================== */
+/* TASK 10 - Responsive Design */
+/* ===================================================== */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    height:auto;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+}
+
+
+/* ===================================================== */
+/* TASK 10 - Media Query */
+/* ===================================================== */
+
+@media screen and (max-width:768px){
+
+    nav ul{
+        flex-direction:column;
+    }
+
+    h1{
+        font-size:24px;
+    }
+
+    h2{
+        font-size:20px;
+    }
+
+    p{
+        font-size:14px;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+    }
+
+    img{
+        width:80%;
+    }
+
+    .container{
+        width:95vw;
+    }
+}
+
+
+/* ===================================================== */
+/* TASK 2 - CTA Button Example */
+/* ===================================================== */
+
+.cta-button{
+    background-color:#007BFF;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.cta-button:hover{
+    background-color:#0056b3;
+}

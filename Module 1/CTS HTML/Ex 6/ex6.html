@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Handling</title>
+    <script>
+        function validatePhone(){
+            let phone =
+            document.getElementById("phone").value;
+            if(phone.length != 10){
+
+                alert("Phone number must contain 10 digits");
+            }
+        }
+        function showFee(){
+            let event =
+            document.getElementById("event").value;
+
+            document.getElementById("fee").innerHTML =
+            "Selected Event: " + event;
+        }
+        function confirmSubmit(){
+            alert("Feedback Submitted");
+        }
+        function enlargeImage(img){
+            img.style.width = "300px";
+        }
+        function countCharacters(){
+            let text =
+            document.getElementById("feedback").value;
+            document.getElementById("count").innerHTML =
+            "Characters: " + text.length;
+        }
+    </script>
+</head>
+<body>
+    <h2>Feedback Form</h2>
+    <input type="text"
+    id="phone"
+    placeholder="Enter Phone Number"
+    onblur="validatePhone()">
+    <br><br>
+    <select id="event"
+    onchange="showFee()">
+        <option>Music</option>
+        <option>Sports</option>
+    </select>
+    <p id="fee"></p>
+    <img src="https://picsum.photos/200/150"
+    ondblclick="enlargeImage(this)">
+    <br><br>
+    <textarea id="feedback"
+    onkeyup="countCharacters()">
+    </textarea>
+    <p id="count">Characters: 0</p>
+    <button onclick="confirmSubmit()">
+        Submit
+    </button>
+</body>
+</html>
